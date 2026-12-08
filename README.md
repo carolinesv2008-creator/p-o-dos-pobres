@@ -121,7 +121,7 @@ Extensões que usamos neste curso:
 Depois de mexer no `php.ini`, **reinicie o Apache** no XAMPP (Stop e Start).
 
 Para conferir quais estão ligadas, rode no terminal:
-
+olá
 ```
 C:\xampp\php\php.exe -m
 ```
