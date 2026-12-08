@@ -1,4 +1,4 @@
-# PHP Orientado a Objetos
+# PHP Orientado a Objetos (apg:readme)
 
 Siga os arquivos **na ordem dos números**. Cada classe (`01-Livro.php`) vem seguida
 do arquivo que a usa (`02-usando-o-Livro.php`). Leia a classe primeiro e depois
